@@ -14,6 +14,10 @@ work: background removal, layer registration, rig calibration, audit, and packag
 > This is **not** an official Live2D / Cubism model. It is a Live2D-style web
 > character rendered with a self-contained WebGL runtime.
 
+> 🎬 **Demo video: coming soon.** The finished tutorial video will be linked here.
+> The repo intentionally ships the toolchain only — character artwork is never committed,
+> so a fresh clone contains no example character images.
+
 ## Features
 
 - Mouse-follow rig (head / eyes / body), auto-blink, breathing idle
