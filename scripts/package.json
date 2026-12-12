@@ -1,0 +1,12 @@
+{
+  "name": "doubao-live2d-scripts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "One character image -> manual web image-gen (Doubao / any AI) RGBA part layers -> single-file Live2D-style WebGL HTML. No API key needed.",
+  "engines": { "node": ">=22.0.0" },
+  "dependencies": {
+    "playwright": "1.65.2",
+    "sharp": "^0.35.6"
+  }
+}

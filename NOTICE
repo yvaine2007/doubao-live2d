@@ -1,0 +1,44 @@
+doubao-live2d
+Copyright (c) 2026 yvaine
+
+This repository is a DERIVATIVE WORK of the `nano-banana-live2d` skill from:
+
+  EvoLinkAI / Awesome-Nano-Banana-3-usecases-library
+  (c) 2024 EvoLink AI, skill author: cheercheung
+  https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-usecases-library
+
+The upstream project carries TWO license markings that do not agree:
+its LICENSE file is the Apache License 2.0 ("Copyright 2024 EvoLink AI"),
+while its README displays a "License: CC BY 4.0" badge. Because the markings
+conflict, this repository satisfies the attribution and modification-notice
+conditions of BOTH:
+
+  - a full copy of the upstream Apache-2.0 license is included (./LICENSE);
+  - every modified file carries a prominent "Modified from upstream" notice;
+  - upstream copyright and attribution notices are retained here;
+  - all changes made in this derivative are listed below and in README.md.
+
+Changes made in this derivative work (summary):
+
+  - Image generation switched from the Nano Banana 3 API (EvoLink) to manual
+    web-based generation (Doubao / 豆包 recommended); no API key required.
+  - scripts/ingest.mjs added: helper for trimming dark borders, making the
+    zoomed face reference crop, and ingesting/rescaling downloaded layers.
+  - assets/viewer/runtime.js: iris deform branch now applies the gaze offset
+    BEFORE computing the eye_white mask UVs, fixing the iris spilling out of
+    the eye socket at gaze extremes; Japanese language support removed
+    (UI is 中文 / English only).
+  - assets/viewer/template.html and i18n.js: language switch reduced to
+    中文 / EN; credit line reworded for the Doubao workflow.
+  - scripts/qa_capture.mjs: cross-platform GL args (metal only on macOS),
+    bilingual QA matrix, optional --bgm music-bed mixing (fade in/out, video
+    stream copied), webm fallback when ffmpeg is absent.
+  - references/: layer prompts rewritten for the manual Doubao workflow;
+    new pitfalls.md documenting real production failures and fixes.
+
+Unmodified upstream files (scripts/live2d_pipeline.mjs, assets shipped as-is
+except where noted above, references/qa.md, references/runtime.md) remain
+governed by the upstream licenses.
+
+Neither the upstream project nor Live2D Inc. is affiliated with this
+repository; the result is a "Live2D-style web character", not a Cubism model.
