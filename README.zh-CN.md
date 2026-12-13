@@ -2,6 +2,8 @@
 
 [English](README.md) | **简体中文**
 
+[![Release](https://img.shields.io/github/v/release/yvaine2007/doubao-live2d)](https://github.com/yvaine2007/doubao-live2d/releases)
+
 把一张角色立绘变成**会眨眼、会说话、会跟视线、尾巴会摇**的 Live2D 风格网页角色——
 成品是一个 ~0.3MB 的 `index.html`，零依赖、离线可用、发微信就能玩。
 

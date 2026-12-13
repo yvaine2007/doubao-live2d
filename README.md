@@ -2,6 +2,8 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
+[![Release](https://img.shields.io/github/v/release/yvaine2007/doubao-live2d)](https://github.com/yvaine2007/doubao-live2d/releases)
+
 Turn a single character illustration into a Live2D-style web character that **blinks,
 talks, follows your cursor, and swishes its tail** — shipped as a single ~0.3 MB
 `index.html`: zero dependencies, works offline, share it in a chat and it just runs.
