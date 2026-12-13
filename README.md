@@ -14,7 +14,7 @@ work: background removal, layer registration, rig calibration, audit, and packag
 > This is **not** an official Live2D / Cubism model. It is a Live2D-style web
 > character rendered with a self-contained WebGL runtime.
 
-> 🎬 **Tutorial video:** [Bilibili (16:9)](https://www.bilibili.com/video/BV1vsCkzMEdV/) · [Douyin (9:16)](https://v.douyin.com/qLLsvUBjNgs/)
+> 🎬 **Tutorial video:** [Bilibili (16:9)](https://www.bilibili.com/video/BV1vsCkzMEdV/) · [Douyin (16:9)](https://v.douyin.com/qLLsvUBjNgs/)
 > The repo intentionally ships the toolchain only — character artwork is never committed,
 > so a fresh clone contains no example character images.
 
