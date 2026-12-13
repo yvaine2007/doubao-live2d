@@ -11,7 +11,7 @@
 
 > 这不是官方 Live2D / Cubism 模型，是 Live2D 风格网页角色（WebGL 自渲染）。
 
-> 🎬 **演示视频：即将上线**，教程成片完成后在此挂链接。
+> 🎬 **教程视频**：[B 站（16:9）](https://www.bilibili.com/video/BV1vsCkzMEdV/) · [抖音（9:16）](https://v.douyin.com/qLLsvUBjNgs/)
 > 本仓库只发布工具链，**不包含任何角色原图**——克隆下来是干净的，示例角色需自行生图构建。
 
 ## 效果
