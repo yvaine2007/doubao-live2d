@@ -38,10 +38,27 @@ straight in a browser: a character that follows the mouse, blinks, talks and swa
 
 ## Setup
 
+Check the environment first (required: Node 22+; optional: ffmpeg for demo video):
+
 ```bash
-cd <skill-root>/scripts && npm install          # sharp (+ playwright for QA)
-npx playwright install chromium                 # optional, only for screenshot QA
+node <skill-root>/scripts/check-env.mjs         # prints [OK]/[MISS]/[OPT]; exit 1 = required tool missing
 ```
+
+One-shot installer, or manual equivalent:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File <skill-root>\scripts\install-deps.ps1    # Windows
+```
+```bash
+bash <skill-root>/scripts/install-deps.sh                                      # macOS / Linux
+# manual equivalent:
+cd <skill-root>/scripts && npm install          # sharp (+ playwright for QA)
+npx playwright install chromium                 # optional, only for screenshot QA / demo video
+```
+
+ffmpeg (optional, demo video / BGM only): Windows `winget install Gyan.FFmpeg`,
+macOS `brew install ffmpeg`, Debian/Ubuntu `sudo apt install ffmpeg`.
+The 12 layers themselves are drawn by hand in the Doubao web app — that step cannot be scripted.
 
 ffmpeg is needed only if you want the demo video. Below, `P=<skill-root>/scripts/live2d_pipeline.mjs`
 and `I=<skill-root>/scripts/ingest.mjs`. Use one working folder per character and run commands

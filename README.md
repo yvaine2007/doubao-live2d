@@ -28,6 +28,33 @@ work: background removal, layer registration, rig calibration, audit, and packag
   reaction, expressions, talk mode, language switch, layer breakdown, wireframe,
   green screen) is recorded into a single MP4 — optionally with a `--bgm` music bed
 
+## Environment check & install
+
+Required: **Node.js 22+** (npm ships with it). Optional: **ffmpeg** (demo video / BGM only),
+**playwright chromium** (QA screenshots / demo video).
+
+```bash
+node scripts/check-env.mjs   # prints [OK]/[MISS]/[OPT] per tool; exit 1 if a required tool is missing
+```
+
+One-shot installer (npm deps + chromium; prints ffmpeg install hints if absent):
+
+```powershell
+# Windows
+powershell -ExecutionPolicy Bypass -File scripts\install-deps.ps1
+```
+
+```bash
+# macOS / Linux
+bash scripts/install-deps.sh
+```
+
+Manual equivalent: `cd scripts && npm install && npx playwright install chromium`.
+ffmpeg: Windows `winget install Gyan.FFmpeg` · macOS `brew install ffmpeg` · Debian/Ubuntu `sudo apt install ffmpeg`.
+
+> The only step that cannot be scripted is drawing the 12 layers in the Doubao web app
+> (free tier) — that part is manual by design. Everything else runs locally.
+
 ## Quick start
 
 ```bash
@@ -60,6 +87,8 @@ SKILL.md                     the full workflow (written for humans and AI agents
 scripts/live2d_pipeline.mjs  local pipeline: plan/clean/lock/calibrate/audit/sheet/build
 scripts/ingest.mjs           helper: trim borders / facecrop reference / layer ingest
 scripts/qa_capture.mjs       screenshot-matrix QA + demo video export (optional --bgm)
+scripts/check-env.mjs        environment check (Node/npm/sharp/playwright/chromium/ffmpeg)
+scripts/install-deps.ps1/.sh one-shot dependency installer (Windows / macOS+Linux)
 assets/viewer/               single-file HTML runtime + template (includes iris-overflow fix)
 references/                  prompts, QA, runtime and pitfalls docs
 ```

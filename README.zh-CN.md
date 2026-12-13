@@ -22,6 +22,32 @@
 - 中 / 英双语界面，手机电脑适配
 - **一键导出演示视频**：网页里的每个动作和操作（跟随、点击互动、表情、说话、语言切换、图层拆解、线框、绿幕）都录进一条 MP4；可选 `--bgm` 自带配乐
 
+## 环境检查与安装
+
+必需：**Node.js 22+**（自带 npm）。可选：**ffmpeg**（仅演示视频 / BGM）、
+**playwright chromium**（QA 截图 / 演示视频）。
+
+```bash
+node scripts/check-env.mjs        # 逐项打印 [OK]/[MISS]/[OPT]；缺必需项时退出码非 0
+```
+
+一键安装（npm 依赖 + chromium；缺 ffmpeg 会提示安装命令）：
+
+```powershell
+# Windows
+powershell -ExecutionPolicy Bypass -File scripts\install-deps.ps1
+```
+
+```bash
+# macOS / Linux
+bash scripts/install-deps.sh
+```
+
+手动等价：`cd scripts && npm install && npx playwright install chromium`。
+ffmpeg：Windows `winget install Gyan.FFmpeg` · macOS `brew install ffmpeg` · Debian/Ubuntu `sudo apt install ffmpeg`。
+
+> 唯一无法脚本化的步骤是在豆包网页版（免费档）手画 12 层图——这步设计上就是手动；其余全部本地脚本完成。
+
 ## 快速开始
 
 ```bash
@@ -53,6 +79,8 @@ SKILL.md                     完整工作流（面向人读，也面向 AI agent
 scripts/live2d_pipeline.mjs  本地流水线：plan/clean/lock/calibrate/audit/sheet/build
 scripts/ingest.mjs           助手：trim 黑边 / facecrop 头部参考图 / 图层回填
 scripts/qa_capture.mjs       截图矩阵 QA + 演示视频导出（可选 --bgm 配乐）
+scripts/check-env.mjs        环境检查（Node/npm/sharp/playwright/chromium/ffmpeg）
+scripts/install-deps.ps1/.sh 一键安装依赖脚本（Windows / macOS+Linux）
 assets/viewer/               单文件 HTML 的 runtime + 模板（已含眼珠溢出修复）
 references/                  提示词、QA、runtime、踩坑文档
 ```
